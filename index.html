@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SuYangChen - Academic Homepage</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --accent: #2563eb;
+      --accent-soft: #dbeafe;
+      --border: #e5e7eb;
+      --shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, #e0ecff 0, transparent 35%),
+        radial-gradient(circle at top right, #f0e7ff 0, transparent 30%),
+        var(--bg);
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .hero {
+      padding: 44px 44px 32px;
+      background: linear-gradient(135deg, #ffffff 0%, #f8fbff 100%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(2rem, 5vw, 2.8rem);
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+    }
+
+    .subtitle {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 14px;
+      margin-top: 18px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: #1e40af;
+      font-size: 0.95rem;
+      text-decoration: none;
+      border: 1px solid #bfdbfe;
+    }
+
+    .pill:hover { background: #cfe2ff; }
+
+    .content { padding: 34px 44px 44px; }
+
+    section { margin-bottom: 30px; }
+    section:last-child { margin-bottom: 0; }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.25rem;
+      letter-spacing: -0.01em;
+      color: #111827;
+    }
+
+    p { margin: 0 0 12px; color: #374151; }
+    ul { margin: 0; padding-left: 1.2rem; color: #374151; }
+    li { margin-bottom: 6px; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 14px;
+    }
+
+    .mini-card {
+      padding: 16px 18px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: #fbfdff;
+    }
+
+    .mini-card strong {
+      display: block;
+      margin-bottom: 4px;
+      color: #111827;
+    }
+
+    .mini-card span {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .footer {
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      text-align: center;
+    }
+
+    a { color: var(--accent); }
+
+    @media (max-width: 640px) {
+      .container { padding: 24px 14px 40px; }
+      .hero { padding: 30px 24px 24px; }
+      .content { padding: 26px 24px 34px; }
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="card">
+      <header class="hero">
+        <h1>SuYangChen</h1>
+
+        <p class="subtitle">
+          Han's Laser Technology Industry Group Co., Ltd.
+        </p>
+
+        <div class="contact">
+          <span class="pill">Affiliation: Han's Laser</span>
+
+          <a class="pill" href="mailto:chensy116359@hanslaser.com">
+            Email: chensy116359@hanslaser.com
+          </a>
+
+          <a class="pill" href="https://github.com/justdoityang" target="_blank" rel="noopener">
+            GitHub: justdoityang
+          </a>
+        </div>
+      </header>
+
+      <div class="content">
+        <section>
+          <h2>About Me</h2>
+          <p>
+            I am SuYangChen, currently working at Han's Laser Technology Industry Group Co., Ltd.
+            My research and work interests include Machine Learning, Computer Vision, and Data Mining.
+          </p>
+          <p>
+            This page provides my basic information, research interests, and contact details.
+          </p>
+        </section>
+
+        <section>
+          <h2>Research Interests</h2>
+          <ul>
+            <li>Machine Learning</li>
+            <li>Computer Vision</li>
+            <li>Data Mining</li>
+            <li>Deep Learning</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Contact and Profiles</h2>
+          <div class="grid">
+            <div class="mini-card">
+              <strong>Email</strong>
+              <span>chensy116359@hanslaser.com</span>
+            </div>
+            <div class="mini-card">
+              <strong>Affiliation</strong>
+              <span>Han's Laser Technology Industry Group Co., Ltd.</span>
+            </div>
+            <div class="mini-card">
+              <strong>GitHub</strong>
+              <span>
+                <a href="https://github.com/justdoityang" target="_blank" rel="noopener">
+                  github.com/justdoityang
+                </a>
+              </span>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <p class="footer">
+      Last updated: 2026 - Personal academic homepage
+    </p>
+  </main>
+</body>
+</html>
